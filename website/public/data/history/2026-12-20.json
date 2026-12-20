@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "article_count": 1027,
-  "last_updated": "2026-12-20T18:06:01.868058",
+  "article_count": 1030,
+  "last_updated": "2026-12-20T21:15:57.786865",
   "articles": [
     {
       "district": "Kushinagar",
@@ -11299,6 +11299,39 @@
       "thumbnail": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/20/5BBEFFCB-0F66-4DFC-80B9-876D2039EB02_1797777217423.jpg",
       "scrape_date": "2026-12-20",
       "scrape_time": "18:06"
+    },
+    {
+      "district": "Gorakhpur",
+      "assembly": "District News",
+      "category": "Law & Order",
+      "headline": "गोरखपुर में शराब पीकर ड्राइविंग पर पुलिस का शिकंजा:9 पकड़े गए, प्रेशर हॉर्न-साइलेंसर वाले 7 वाहनों के कटे चालान",
+      "summary": "गोरखपुर में ट्रैफिक पुलिस ने रविवार को ड्रंकन ड्राइव और मॉडिफाइड साइलेंसर के खिलाफ विशेष चेकिंग अभियान चलाया। इस दौरान बाघागाड़ा, टीपी नगर और पादरी बाजार चौराहे पर विशेष चेकिंग शराब के नशे में गाड़ी चलाने वाले 9 चालकों पर कार्रवाई की।",
+      "url": "https://www.bhaskar.com/local/uttar-pradesh/gorakhpur/news/gorakhpur-traffic-police-drunken-driving-challan-modified-silencer-140048882.html",
+      "thumbnail": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/21/cover_1797794583028.jpg",
+      "scrape_date": "2026-12-20",
+      "scrape_time": "21:15"
+    },
+    {
+      "district": "Gorakhpur",
+      "assembly": "District News",
+      "category": "Law & Order",
+      "headline": "गोरखपुर में ब्रांड बताकर बेचते थे नकली शराब, गिरफ्तार:कबाड़ियों से खाली बोतलें खरीदकर शराब में भरते थे पानी",
+      "summary": "गोरखपुर पुरानी शराब की खाली बोतलों में पानी मिलाकर नकली शराब तैयार करने और उसे नामी ब्रांड के नाम पर बेचने का मामला सामने आया है। आबकारी विभाग की टीम ने शुक्रवार को गायघाट ढाले के पास सेंदुली-बेंदुली स्थित कम्पोजिट मदिरा दुकान पर छापा मारा।",
+      "url": "https://www.bhaskar.com/local/uttar-pradesh/gorakhpur/news/gorakhpur-fake-liquor-scam-arrest-police-raid-brand-bottles-140048638.html",
+      "thumbnail": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/21/gifmagic_site_-_2026-12-21t002044_031_1797792648254.gif",
+      "scrape_date": "2026-12-20",
+      "scrape_time": "21:15"
+    },
+    {
+      "district": "Maharajganj",
+      "assembly": "Nichlaul",
+      "category": "Agriculture",
+      "headline": "महराजगंज में भाजपा की विधानसभा स्तरीय बैठक:जन आशीर्वाद यात्रा की तैयारियों पदाधिकारी और कार्यकर्ताओं में चर्चा",
+      "summary": "महराजगंज के सिसवा स्थित सिल्वर फिनिक्स मैरिज हॉल में रविवार को भाजपा की विधानसभा स्तरीय बैठक हुई। इसमें जन आशीर्वाद यात्रा की तैयारियों को लेकर चर्चा की गई।",
+      "url": "https://www.bhaskar.com/local/uttar-pradesh/maharajganj/nichlaul/news/maharajganj-bjp-jan-ashirwad-yatra-preparations-meeting-siswa-140048348.html",
+      "thumbnail": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/20/03e50c42-e289-405d-a178-acf21b85d62f_1797788718886.jpg",
+      "scrape_date": "2026-12-20",
+      "scrape_time": "21:15"
     }
   ]
 }
